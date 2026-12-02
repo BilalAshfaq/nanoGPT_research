@@ -1,0 +1,590 @@
+{
+  "manifest_id": "global-sgdm-momentum-099-lr-exploratory-v1",
+  "results": [
+    {
+      "optimizer_name": "global_sgdm",
+      "outcome": {
+        "optimizer_name": "global_sgdm",
+        "resumed": false,
+        "return_code": 0,
+        "run_id": "global_sgdm_lr0.1_mom0.99_mwd0",
+        "run_name": "global_sgdm_gpt2-124m_lr0.1_mom0.99_mwd0_seed1337_scaleglobal",
+        "started_at": "2026-09-02T14:32:09.089664+00:00",
+        "status": "completed",
+        "updated_at": "2026-09-02T14:48:18.633025+00:00"
+      },
+      "output_directory": "/shared/home/bilal.ashfaq/nano research/nanoGPT_research/nanogpt-study-runs/global-sgdm-momentum-099-lr-exploratory-v1/global_sgdm_gpt2-124m_lr0.1_mom0.99_mwd0_seed1337_scaleglobal",
+      "resumed": false,
+      "run_id": "global_sgdm_lr0.1_mom0.99_mwd0",
+      "run_name": "global_sgdm_gpt2-124m_lr0.1_mom0.99_mwd0_seed1337_scaleglobal",
+      "run_summary": {
+        "data": {
+          "dataset": "openwebtext",
+          "ddp_world_size": 2,
+          "effective_batch_size": 480,
+          "gradient_accumulation_steps_per_process": 20,
+          "micro_batch_size": 12,
+          "sequence_length": 1024,
+          "tokenizer": "gpt2",
+          "tokens_per_iteration": 491520
+        },
+        "git_commit": "abb8901289babc9aa8a69c1093efe535afa912ac",
+        "hardware": {
+          "cpu_count": 512,
+          "cuda": {
+            "compute_capability": [
+              12,
+              0
+            ],
+            "device_count": 2,
+            "device_name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+            "total_memory_bytes": 101975851008
+          },
+          "device": "cuda:0",
+          "device_type": "cuda",
+          "platform": "Linux-6.8.0-136-generic-x86_64-with-glibc2.39",
+          "processor": "x86_64",
+          "torch_version": "2.13.0+cu130"
+        },
+        "metrics": {
+          "divergence_status": "not_observed",
+          "effective_auxiliary_learning_rate": 5.9999999999999995e-05,
+          "effective_matrix_learning_rate": 0.010000000000000002,
+          "gradient_clipping_count": 995,
+          "gradient_clipping_enabled": true,
+          "gradient_clipping_frequency": 0.995,
+          "latest_evaluation_step": 999,
+          "latest_evaluation_train_loss": 5.327675819396973,
+          "latest_training_loss": 5.254384875297546,
+          "latest_validation_loss": 5.323456287384033,
+          "mean_optimizer_step_time_seconds": 0.0022821134393215185,
+          "numerical_event_count": 0,
+          "numerical_status": "ok",
+          "optimizer_step_time_samples": 1000,
+          "optimizer_step_time_total_seconds": 2.2821134393215186,
+          "peak_gpu_memory_bytes": 10324301824,
+          "peak_gpu_memory_status": "measured",
+          "total_wall_time_seconds": 959.0564000927843
+        },
+        "precision": {
+          "allow_tf32": true,
+          "dtype": "bfloat16",
+          "grad_scaler_enabled": false
+        },
+        "progress": {
+          "configured_max_iters": 999,
+          "configured_token_budget": 491520000,
+          "optimizer_step_attempts": 1000,
+          "optimizer_steps": 1000,
+          "planned_optimizer_step_attempts": 1000,
+          "processed_tokens": 491520000
+        }
+      },
+      "run_summary_path": "/shared/home/bilal.ashfaq/nano research/nanoGPT_research/nanogpt-study-runs/global-sgdm-momentum-099-lr-exploratory-v1/global_sgdm_gpt2-124m_lr0.1_mom0.99_mwd0_seed1337_scaleglobal/run_summary.json",
+      "seed": 1337,
+      "selection_record": {
+        "auxiliary_learning_rate": 5.9999999999999995e-05,
+        "matrix_learning_rate": 0.010000000000000002,
+        "processed_tokens": 491028480,
+        "step": 999,
+        "train_loss": 5.327675819396973,
+        "validation_loss": 5.323456287384033
+      },
+      "selection_values": {
+        "learning_rate": 0.1,
+        "momentum": 0.99,
+        "scaling_rule": "global",
+        "weight_decay": 0.0
+      },
+      "status": "completed"
+    },
+    {
+      "optimizer_name": "global_sgdm",
+      "outcome": {
+        "optimizer_name": "global_sgdm",
+        "resumed": false,
+        "return_code": 0,
+        "run_id": "global_sgdm_lr0.01_mom0.99_mwd0",
+        "run_name": "global_sgdm_gpt2-124m_lr0.01_mom0.99_mwd0_seed1337_scaleglobal",
+        "started_at": "2026-09-02T14:48:18.639073+00:00",
+        "status": "completed",
+        "updated_at": "2026-09-02T15:04:27.285747+00:00"
+      },
+      "output_directory": "/shared/home/bilal.ashfaq/nano research/nanoGPT_research/nanogpt-study-runs/global-sgdm-momentum-099-lr-exploratory-v1/global_sgdm_gpt2-124m_lr0.01_mom0.99_mwd0_seed1337_scaleglobal",
+      "resumed": false,
+      "run_id": "global_sgdm_lr0.01_mom0.99_mwd0",
+      "run_name": "global_sgdm_gpt2-124m_lr0.01_mom0.99_mwd0_seed1337_scaleglobal",
+      "run_summary": {
+        "data": {
+          "dataset": "openwebtext",
+          "ddp_world_size": 2,
+          "effective_batch_size": 480,
+          "gradient_accumulation_steps_per_process": 20,
+          "micro_batch_size": 12,
+          "sequence_length": 1024,
+          "tokenizer": "gpt2",
+          "tokens_per_iteration": 491520
+        },
+        "git_commit": "abb8901289babc9aa8a69c1093efe535afa912ac",
+        "hardware": {
+          "cpu_count": 512,
+          "cuda": {
+            "compute_capability": [
+              12,
+              0
+            ],
+            "device_count": 2,
+            "device_name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+            "total_memory_bytes": 101975851008
+          },
+          "device": "cuda:0",
+          "device_type": "cuda",
+          "platform": "Linux-6.8.0-136-generic-x86_64-with-glibc2.39",
+          "processor": "x86_64",
+          "torch_version": "2.13.0+cu130"
+        },
+        "metrics": {
+          "divergence_status": "not_observed",
+          "effective_auxiliary_learning_rate": 5.9999999999999995e-05,
+          "effective_matrix_learning_rate": 0.001,
+          "gradient_clipping_count": 1000,
+          "gradient_clipping_enabled": true,
+          "gradient_clipping_frequency": 1.0,
+          "latest_evaluation_step": 999,
+          "latest_evaluation_train_loss": 5.332647800445557,
+          "latest_training_loss": 5.266996622085571,
+          "latest_validation_loss": 5.327123641967773,
+          "mean_optimizer_step_time_seconds": 0.0023047676799297337,
+          "numerical_event_count": 0,
+          "numerical_status": "ok",
+          "optimizer_step_time_samples": 1000,
+          "optimizer_step_time_total_seconds": 2.304767679929734,
+          "peak_gpu_memory_bytes": 10324301824,
+          "peak_gpu_memory_status": "measured",
+          "total_wall_time_seconds": 957.7154433792457
+        },
+        "precision": {
+          "allow_tf32": true,
+          "dtype": "bfloat16",
+          "grad_scaler_enabled": false
+        },
+        "progress": {
+          "configured_max_iters": 999,
+          "configured_token_budget": 491520000,
+          "optimizer_step_attempts": 1000,
+          "optimizer_steps": 1000,
+          "planned_optimizer_step_attempts": 1000,
+          "processed_tokens": 491520000
+        }
+      },
+      "run_summary_path": "/shared/home/bilal.ashfaq/nano research/nanoGPT_research/nanogpt-study-runs/global-sgdm-momentum-099-lr-exploratory-v1/global_sgdm_gpt2-124m_lr0.01_mom0.99_mwd0_seed1337_scaleglobal/run_summary.json",
+      "seed": 1337,
+      "selection_record": {
+        "auxiliary_learning_rate": 5.9999999999999995e-05,
+        "matrix_learning_rate": 0.001,
+        "processed_tokens": 491028480,
+        "step": 999,
+        "train_loss": 5.332647800445557,
+        "validation_loss": 5.327123641967773
+      },
+      "selection_values": {
+        "learning_rate": 0.01,
+        "momentum": 0.99,
+        "scaling_rule": "global",
+        "weight_decay": 0.0
+      },
+      "status": "completed"
+    },
+    {
+      "optimizer_name": "global_sgdm",
+      "outcome": {
+        "optimizer_name": "global_sgdm",
+        "resumed": false,
+        "return_code": 0,
+        "run_id": "global_sgdm_lr0.001_mom0.99_mwd0",
+        "run_name": "global_sgdm_gpt2-124m_lr0.001_mom0.99_mwd0_seed1337_scaleglobal",
+        "started_at": "2026-09-02T15:04:27.291487+00:00",
+        "status": "completed",
+        "updated_at": "2026-09-02T15:20:36.350513+00:00"
+      },
+      "output_directory": "/shared/home/bilal.ashfaq/nano research/nanoGPT_research/nanogpt-study-runs/global-sgdm-momentum-099-lr-exploratory-v1/global_sgdm_gpt2-124m_lr0.001_mom0.99_mwd0_seed1337_scaleglobal",
+      "resumed": false,
+      "run_id": "global_sgdm_lr0.001_mom0.99_mwd0",
+      "run_name": "global_sgdm_gpt2-124m_lr0.001_mom0.99_mwd0_seed1337_scaleglobal",
+      "run_summary": {
+        "data": {
+          "dataset": "openwebtext",
+          "ddp_world_size": 2,
+          "effective_batch_size": 480,
+          "gradient_accumulation_steps_per_process": 20,
+          "micro_batch_size": 12,
+          "sequence_length": 1024,
+          "tokenizer": "gpt2",
+          "tokens_per_iteration": 491520
+        },
+        "git_commit": "abb8901289babc9aa8a69c1093efe535afa912ac",
+        "hardware": {
+          "cpu_count": 512,
+          "cuda": {
+            "compute_capability": [
+              12,
+              0
+            ],
+            "device_count": 2,
+            "device_name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+            "total_memory_bytes": 101975851008
+          },
+          "device": "cuda:0",
+          "device_type": "cuda",
+          "platform": "Linux-6.8.0-136-generic-x86_64-with-glibc2.39",
+          "processor": "x86_64",
+          "torch_version": "2.13.0+cu130"
+        },
+        "metrics": {
+          "divergence_status": "not_observed",
+          "effective_auxiliary_learning_rate": 5.9999999999999995e-05,
+          "effective_matrix_learning_rate": 0.0001,
+          "gradient_clipping_count": 1000,
+          "gradient_clipping_enabled": true,
+          "gradient_clipping_frequency": 1.0,
+          "latest_evaluation_step": 999,
+          "latest_evaluation_train_loss": 5.370030403137207,
+          "latest_training_loss": 5.30190110206604,
+          "latest_validation_loss": 5.364421844482422,
+          "mean_optimizer_step_time_seconds": 0.002280894273281098,
+          "numerical_event_count": 0,
+          "numerical_status": "ok",
+          "optimizer_step_time_samples": 1000,
+          "optimizer_step_time_total_seconds": 2.280894273281098,
+          "peak_gpu_memory_bytes": 10324301824,
+          "peak_gpu_memory_status": "measured",
+          "total_wall_time_seconds": 958.110296015162
+        },
+        "precision": {
+          "allow_tf32": true,
+          "dtype": "bfloat16",
+          "grad_scaler_enabled": false
+        },
+        "progress": {
+          "configured_max_iters": 999,
+          "configured_token_budget": 491520000,
+          "optimizer_step_attempts": 1000,
+          "optimizer_steps": 1000,
+          "planned_optimizer_step_attempts": 1000,
+          "processed_tokens": 491520000
+        }
+      },
+      "run_summary_path": "/shared/home/bilal.ashfaq/nano research/nanoGPT_research/nanogpt-study-runs/global-sgdm-momentum-099-lr-exploratory-v1/global_sgdm_gpt2-124m_lr0.001_mom0.99_mwd0_seed1337_scaleglobal/run_summary.json",
+      "seed": 1337,
+      "selection_record": {
+        "auxiliary_learning_rate": 5.9999999999999995e-05,
+        "matrix_learning_rate": 0.0001,
+        "processed_tokens": 491028480,
+        "step": 999,
+        "train_loss": 5.370030403137207,
+        "validation_loss": 5.364421844482422
+      },
+      "selection_values": {
+        "learning_rate": 0.001,
+        "momentum": 0.99,
+        "scaling_rule": "global",
+        "weight_decay": 0.0
+      },
+      "status": "completed"
+    },
+    {
+      "optimizer_name": "global_sgdm",
+      "outcome": {
+        "optimizer_name": "global_sgdm",
+        "resumed": false,
+        "return_code": 0,
+        "run_id": "global_sgdm_lr0.0001_mom0.99_mwd0",
+        "run_name": "global_sgdm_gpt2-124m_lr0.0001_mom0.99_mwd0_seed1337_scaleglobal",
+        "started_at": "2026-09-02T15:20:36.356256+00:00",
+        "status": "completed",
+        "updated_at": "2026-09-02T15:36:45.621367+00:00"
+      },
+      "output_directory": "/shared/home/bilal.ashfaq/nano research/nanoGPT_research/nanogpt-study-runs/global-sgdm-momentum-099-lr-exploratory-v1/global_sgdm_gpt2-124m_lr0.0001_mom0.99_mwd0_seed1337_scaleglobal",
+      "resumed": false,
+      "run_id": "global_sgdm_lr0.0001_mom0.99_mwd0",
+      "run_name": "global_sgdm_gpt2-124m_lr0.0001_mom0.99_mwd0_seed1337_scaleglobal",
+      "run_summary": {
+        "data": {
+          "dataset": "openwebtext",
+          "ddp_world_size": 2,
+          "effective_batch_size": 480,
+          "gradient_accumulation_steps_per_process": 20,
+          "micro_batch_size": 12,
+          "sequence_length": 1024,
+          "tokenizer": "gpt2",
+          "tokens_per_iteration": 491520
+        },
+        "git_commit": "abb8901289babc9aa8a69c1093efe535afa912ac",
+        "hardware": {
+          "cpu_count": 512,
+          "cuda": {
+            "compute_capability": [
+              12,
+              0
+            ],
+            "device_count": 2,
+            "device_name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+            "total_memory_bytes": 101975851008
+          },
+          "device": "cuda:0",
+          "device_type": "cuda",
+          "platform": "Linux-6.8.0-136-generic-x86_64-with-glibc2.39",
+          "processor": "x86_64",
+          "torch_version": "2.13.0+cu130"
+        },
+        "metrics": {
+          "divergence_status": "not_observed",
+          "effective_auxiliary_learning_rate": 5.9999999999999995e-05,
+          "effective_matrix_learning_rate": 1e-05,
+          "gradient_clipping_count": 1000,
+          "gradient_clipping_enabled": true,
+          "gradient_clipping_frequency": 1.0,
+          "latest_evaluation_step": 999,
+          "latest_evaluation_train_loss": 5.378851413726807,
+          "latest_training_loss": 5.310006737709045,
+          "latest_validation_loss": 5.37319803237915,
+          "mean_optimizer_step_time_seconds": 0.002283988962173461,
+          "numerical_event_count": 0,
+          "numerical_status": "ok",
+          "optimizer_step_time_samples": 1000,
+          "optimizer_step_time_total_seconds": 2.283988962173461,
+          "peak_gpu_memory_bytes": 10324301824,
+          "peak_gpu_memory_status": "measured",
+          "total_wall_time_seconds": 958.4026763453148
+        },
+        "precision": {
+          "allow_tf32": true,
+          "dtype": "bfloat16",
+          "grad_scaler_enabled": false
+        },
+        "progress": {
+          "configured_max_iters": 999,
+          "configured_token_budget": 491520000,
+          "optimizer_step_attempts": 1000,
+          "optimizer_steps": 1000,
+          "planned_optimizer_step_attempts": 1000,
+          "processed_tokens": 491520000
+        }
+      },
+      "run_summary_path": "/shared/home/bilal.ashfaq/nano research/nanoGPT_research/nanogpt-study-runs/global-sgdm-momentum-099-lr-exploratory-v1/global_sgdm_gpt2-124m_lr0.0001_mom0.99_mwd0_seed1337_scaleglobal/run_summary.json",
+      "seed": 1337,
+      "selection_record": {
+        "auxiliary_learning_rate": 5.9999999999999995e-05,
+        "matrix_learning_rate": 1e-05,
+        "processed_tokens": 491028480,
+        "step": 999,
+        "train_loss": 5.378851413726807,
+        "validation_loss": 5.37319803237915
+      },
+      "selection_values": {
+        "learning_rate": 0.0001,
+        "momentum": 0.99,
+        "scaling_rule": "global",
+        "weight_decay": 0.0
+      },
+      "status": "completed"
+    },
+    {
+      "optimizer_name": "global_sgdm",
+      "outcome": {
+        "optimizer_name": "global_sgdm",
+        "resumed": false,
+        "return_code": 0,
+        "run_id": "global_sgdm_lr0.00001_mom0.99_mwd0",
+        "run_name": "global_sgdm_gpt2-124m_lr0.00001_mom0.99_mwd0_seed1337_scaleglobal",
+        "started_at": "2026-09-02T15:36:45.627636+00:00",
+        "status": "completed",
+        "updated_at": "2026-09-02T15:52:58.567241+00:00"
+      },
+      "output_directory": "/shared/home/bilal.ashfaq/nano research/nanoGPT_research/nanogpt-study-runs/global-sgdm-momentum-099-lr-exploratory-v1/global_sgdm_gpt2-124m_lr0.00001_mom0.99_mwd0_seed1337_scaleglobal",
+      "resumed": false,
+      "run_id": "global_sgdm_lr0.00001_mom0.99_mwd0",
+      "run_name": "global_sgdm_gpt2-124m_lr0.00001_mom0.99_mwd0_seed1337_scaleglobal",
+      "run_summary": {
+        "data": {
+          "dataset": "openwebtext",
+          "ddp_world_size": 2,
+          "effective_batch_size": 480,
+          "gradient_accumulation_steps_per_process": 20,
+          "micro_batch_size": 12,
+          "sequence_length": 1024,
+          "tokenizer": "gpt2",
+          "tokens_per_iteration": 491520
+        },
+        "git_commit": "abb8901289babc9aa8a69c1093efe535afa912ac",
+        "hardware": {
+          "cpu_count": 512,
+          "cuda": {
+            "compute_capability": [
+              12,
+              0
+            ],
+            "device_count": 2,
+            "device_name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+            "total_memory_bytes": 101975851008
+          },
+          "device": "cuda:0",
+          "device_type": "cuda",
+          "platform": "Linux-6.8.0-136-generic-x86_64-with-glibc2.39",
+          "processor": "x86_64",
+          "torch_version": "2.13.0+cu130"
+        },
+        "metrics": {
+          "divergence_status": "not_observed",
+          "effective_auxiliary_learning_rate": 5.9999999999999995e-05,
+          "effective_matrix_learning_rate": 1.0000000000000002e-06,
+          "gradient_clipping_count": 1000,
+          "gradient_clipping_enabled": true,
+          "gradient_clipping_frequency": 1.0,
+          "latest_evaluation_step": 999,
+          "latest_evaluation_train_loss": 5.380728721618652,
+          "latest_training_loss": 5.311546325683594,
+          "latest_validation_loss": 5.374987602233887,
+          "mean_optimizer_step_time_seconds": 0.0023071118078231818,
+          "numerical_event_count": 0,
+          "numerical_status": "ok",
+          "optimizer_step_time_samples": 1000,
+          "optimizer_step_time_total_seconds": 2.3071118078231816,
+          "peak_gpu_memory_bytes": 10324301824,
+          "peak_gpu_memory_status": "measured",
+          "total_wall_time_seconds": 961.7462530508637
+        },
+        "precision": {
+          "allow_tf32": true,
+          "dtype": "bfloat16",
+          "grad_scaler_enabled": false
+        },
+        "progress": {
+          "configured_max_iters": 999,
+          "configured_token_budget": 491520000,
+          "optimizer_step_attempts": 1000,
+          "optimizer_steps": 1000,
+          "planned_optimizer_step_attempts": 1000,
+          "processed_tokens": 491520000
+        }
+      },
+      "run_summary_path": "/shared/home/bilal.ashfaq/nano research/nanoGPT_research/nanogpt-study-runs/global-sgdm-momentum-099-lr-exploratory-v1/global_sgdm_gpt2-124m_lr0.00001_mom0.99_mwd0_seed1337_scaleglobal/run_summary.json",
+      "seed": 1337,
+      "selection_record": {
+        "auxiliary_learning_rate": 5.9999999999999995e-05,
+        "matrix_learning_rate": 1.0000000000000002e-06,
+        "processed_tokens": 491028480,
+        "step": 999,
+        "train_loss": 5.380728721618652,
+        "validation_loss": 5.374987602233887
+      },
+      "selection_values": {
+        "learning_rate": 1e-05,
+        "momentum": 0.99,
+        "scaling_rule": "global",
+        "weight_decay": 0.0
+      },
+      "status": "completed"
+    }
+  ],
+  "winners": {
+    "global_sgdm": {
+      "optimizer_name": "global_sgdm",
+      "outcome": {
+        "optimizer_name": "global_sgdm",
+        "resumed": false,
+        "return_code": 0,
+        "run_id": "global_sgdm_lr0.1_mom0.99_mwd0",
+        "run_name": "global_sgdm_gpt2-124m_lr0.1_mom0.99_mwd0_seed1337_scaleglobal",
+        "started_at": "2026-09-02T14:32:09.089664+00:00",
+        "status": "completed",
+        "updated_at": "2026-09-02T14:48:18.633025+00:00"
+      },
+      "output_directory": "/shared/home/bilal.ashfaq/nano research/nanoGPT_research/nanogpt-study-runs/global-sgdm-momentum-099-lr-exploratory-v1/global_sgdm_gpt2-124m_lr0.1_mom0.99_mwd0_seed1337_scaleglobal",
+      "resumed": false,
+      "run_id": "global_sgdm_lr0.1_mom0.99_mwd0",
+      "run_name": "global_sgdm_gpt2-124m_lr0.1_mom0.99_mwd0_seed1337_scaleglobal",
+      "run_summary": {
+        "data": {
+          "dataset": "openwebtext",
+          "ddp_world_size": 2,
+          "effective_batch_size": 480,
+          "gradient_accumulation_steps_per_process": 20,
+          "micro_batch_size": 12,
+          "sequence_length": 1024,
+          "tokenizer": "gpt2",
+          "tokens_per_iteration": 491520
+        },
+        "git_commit": "abb8901289babc9aa8a69c1093efe535afa912ac",
+        "hardware": {
+          "cpu_count": 512,
+          "cuda": {
+            "compute_capability": [
+              12,
+              0
+            ],
+            "device_count": 2,
+            "device_name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+            "total_memory_bytes": 101975851008
+          },
+          "device": "cuda:0",
+          "device_type": "cuda",
+          "platform": "Linux-6.8.0-136-generic-x86_64-with-glibc2.39",
+          "processor": "x86_64",
+          "torch_version": "2.13.0+cu130"
+        },
+        "metrics": {
+          "divergence_status": "not_observed",
+          "effective_auxiliary_learning_rate": 5.9999999999999995e-05,
+          "effective_matrix_learning_rate": 0.010000000000000002,
+          "gradient_clipping_count": 995,
+          "gradient_clipping_enabled": true,
+          "gradient_clipping_frequency": 0.995,
+          "latest_evaluation_step": 999,
+          "latest_evaluation_train_loss": 5.327675819396973,
+          "latest_training_loss": 5.254384875297546,
+          "latest_validation_loss": 5.323456287384033,
+          "mean_optimizer_step_time_seconds": 0.0022821134393215185,
+          "numerical_event_count": 0,
+          "numerical_status": "ok",
+          "optimizer_step_time_samples": 1000,
+          "optimizer_step_time_total_seconds": 2.2821134393215186,
+          "peak_gpu_memory_bytes": 10324301824,
+          "peak_gpu_memory_status": "measured",
+          "total_wall_time_seconds": 959.0564000927843
+        },
+        "precision": {
+          "allow_tf32": true,
+          "dtype": "bfloat16",
+          "grad_scaler_enabled": false
+        },
+        "progress": {
+          "configured_max_iters": 999,
+          "configured_token_budget": 491520000,
+          "optimizer_step_attempts": 1000,
+          "optimizer_steps": 1000,
+          "planned_optimizer_step_attempts": 1000,
+          "processed_tokens": 491520000
+        }
+      },
+      "run_summary_path": "/shared/home/bilal.ashfaq/nano research/nanoGPT_research/nanogpt-study-runs/global-sgdm-momentum-099-lr-exploratory-v1/global_sgdm_gpt2-124m_lr0.1_mom0.99_mwd0_seed1337_scaleglobal/run_summary.json",
+      "seed": 1337,
+      "selection_metric": 5.323456287384033,
+      "selection_record": {
+        "auxiliary_learning_rate": 5.9999999999999995e-05,
+        "matrix_learning_rate": 0.010000000000000002,
+        "processed_tokens": 491028480,
+        "step": 999,
+        "train_loss": 5.327675819396973,
+        "validation_loss": 5.323456287384033
+      },
+      "selection_values": {
+        "learning_rate": 0.1,
+        "momentum": 0.99,
+        "scaling_rule": "global",
+        "weight_decay": 0.0
+      },
+      "status": "completed"
+    }
+  }
+}
